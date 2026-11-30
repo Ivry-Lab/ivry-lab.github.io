@@ -1,5 +1,23 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1016/j.brs.2026.103264
+  title: Manipulating speech perception with amplitude-modulated kilohertz magnetic
+    perturbation (AM-kTMP)
+  authors:
+  - Ram K. Pari
+  - Christina Merrick
+  - Philipp Reber
+  - Cidnee Luu
+  - Richard B. Ivry
+  - Daniel Sheltraw
+  - Ludovica Labruna
+  - Benedikt Zoefel
+  publisher: Brain Stimulation
+  date: '2027-01-01'
+  link: https://doi.org/hct67c
+  orcid: 0000-0003-4728-5130
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.64898/2026.10.05.26364594
   title: 'Kilohertz Transcranial Magnetic Perturbation (kTMP) for Upper Extremity
     Motor Recovery After Stroke: A Nonrandomized Pilot Trial'
